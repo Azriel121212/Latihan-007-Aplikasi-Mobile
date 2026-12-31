@@ -1,17 +1,30 @@
-# mobile8
+# Latihan 007 Aplikasi Mobile
 
-A new Flutter project.
+Aplikasi Flutter untuk latihan menampilkan daftar dengan `ListView`.
 
-## Getting Started
+Halaman utama menampilkan lima kontak. Tiap baris menampilkan nama
+sebagai judul dan email sebagai isi. Isi halaman berasal dari latihan
+di `contoh/listview.dart`.
 
-This project is a starting point for a Flutter application.
+## Struktur
 
-A few resources to get you started if this is your first Flutter project:
+- `lib/main.dart` adalah titik masuk aplikasi.
+- `lib/pages/email_list_page.dart` adalah halaman daftar email.
+- `contoh/` berisi berkas latihan awal.
+- `test/widget_test.dart` menguji halaman daftar email.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Cara menjalankan
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Pastikan Flutter sudah terpasang. Lalu jalankan perintah berikut.
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Cara memeriksa
+
+```bash
+flutter analyze
+flutter test
+```
